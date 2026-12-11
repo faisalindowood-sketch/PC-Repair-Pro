@@ -1,0 +1,7 @@
+*.log
+*.zip
+Reports/
+DriverBackup/
+.env
+*.pfx
+*.key
